@@ -1,0 +1,1 @@
+Conflitos acontecem quando duas pessoas fazem alteração na mesma parte do arquivo, e o git não consigo decidir sozinho qual versão manter
